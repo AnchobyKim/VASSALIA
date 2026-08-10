@@ -47,7 +47,7 @@
 
 ### 포함된 Windows 빌드 실행
 
-1. `Builds/Vassalia` 폴더를 통째로 유지합니다.
+1. `Builds/Vassalia` 폴더로 들어갑니다.
 2. `Builds/Vassalia/Vassalia.exe`를 실행합니다.
 
 실행 파일과 함께 있는 `Vassalia_Data`, `MonoBleedingEdge` 등의 폴더를 이동하거나 삭제하면 실행되지 않을 수 있습니다.
