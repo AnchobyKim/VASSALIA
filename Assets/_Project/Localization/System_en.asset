@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: System_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 083606c394cceaf479b1b4c4e0d61abf, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 889335808
+    m_Localized: This offer is unavailable.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 910307328
+    m_Localized: Not enough gold!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 910307329
+    m_Localized: The bench is full!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 910307330
+    m_Localized: Maximum level reached.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 910307331
+    m_Localized: Unit not found.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 910307332
+    m_Localized: That position is unavailable.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 910307333
+    m_Localized: The board is full!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 910307334
+    m_Localized: Deploy at least one unit.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 910307335
+    m_Localized: Combat is being prepared.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679570767872
+    m_Localized: Victory!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739392
+    m_Localized: Defeat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739393
+    m_Localized: Stalemate. The battle is lost.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739394
+    m_Localized: Game Over
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739395
+    m_Localized: Demo Clear!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739396
+    m_Localized: You leave the Wanderer Shop.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739397
+    m_Localized: You gain gold and two Item Removers.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739398
+    m_Localized: This node cannot advance.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739399
+    m_Localized: You pass the Magic Troupe.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739400
+    m_Localized: You pass the Fountain of Change.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739401
+    m_Localized: You pray at the Purification Altar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739402
+    m_Localized: You search the Abandoned Armory.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739403
+    m_Localized: You pass the Cursed Statue.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739404
+    m_Localized: Phantom Curses cannot be purchased.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739405
+    m_Localized: Rerolls are sealed for this node.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739406
+    m_Localized: Unit placement is petrified for this node.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

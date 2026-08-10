@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 904c4bebeff4360418db457414eeaf1c, type: 3}
+  m_Name: Chapter2_BossEncounter02
+  m_EditorClassIdentifier: Assembly-CSharp::Vassalia.Combat.EnemyEncounterSO
+  encounterId: Chapter2_BossEncounter02
+  contentCatalog: {fileID: 11400000, guid: 1748fe7de0ed00e4d8483351c1405c44, type: 2}
+  enemies:
+  - coordinate: 2
+    unitId: char_045
+    star: 3
+    equipmentIds:
+    - warded_cloak
+    - crystal_staff
+    - vitality_belt
+  - coordinate: 5
+    unitId: char_047
+    star: 3
+    equipmentIds:
+    - crystal_staff
+    - vitality_belt
+    - duelist_blade
+  - coordinate: 8
+    unitId: char_049
+    star: 3
+    equipmentIds:
+    - vitality_belt
+    - duelist_blade
+  - coordinate: 11
+    unitId: char_001
+    star: 3
+    equipmentIds:
+    - duelist_blade
+    - apprentice_orb
+  - coordinate: 22
+    unitId: char_003
+    star: 3
+    equipmentIds:
+    - apprentice_orb
+    - plate_vest
+  - coordinate: 17
+    unitId: char_005
+    star: 3
+    equipmentIds:
+    - plate_vest
+    - warded_cloak
+  - coordinate: 28
+    unitId: char_007
+    star: 3
+    equipmentIds:
+    - warded_cloak
+    - crystal_staff
+  - coordinate: 31
+    unitId: char_009
+    star: 3
+    equipmentIds:
+    - crystal_staff
+    - vitality_belt

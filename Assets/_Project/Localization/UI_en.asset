@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 7f749c57fda80a647a0809bf23b82ce2, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 3288477696
+    m_Localized: Select a unit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3330420736
+    m_Localized: '{0}  |  {1}-star'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3334615040
+    m_Localized: Chapter {0}  Node {1} ({7})   Gold {2}   Level {3}   Field {4}/{5}  
+      Lives {6}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3334615041
+    m_Localized: Reroll  {0} Gold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3334615042
+    m_Localized: Level Up  4 Gold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3334615043
+    m_Localized: Unlock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3334615044
+    m_Localized: Lock Shop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3334615045
+    m_Localized: Start Battle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3334615046
+    m_Localized: Sold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3334615047
+    m_Localized: '{0} Gold  {1}
+
+      {2}  |  {3}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3334615048
+    m_Localized: Demo Character
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682863296512
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239552
+    m_Localized: Sell
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239553
+    m_Localized: '{0} Gold  Curse
+
+      {1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239554
+    m_Localized: Combat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239555
+    m_Localized: Elite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239556
+    m_Localized: Boss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239557
+    m_Localized: Shop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239558
+    m_Localized: Regroup
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239559
+    m_Localized: Event
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239560
+    m_Localized: Demo Clear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239561
+    m_Localized: Game Over
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

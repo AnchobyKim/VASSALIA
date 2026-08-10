@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: System Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: System
+  m_TableCollectionNameGuidString: 083606c394cceaf479b1b4c4e0d61abf
+  m_Entries:
+  - m_Id: 889335808
+    m_Key: system.offer_unavailable
+    m_Metadata:
+      m_Items: []
+  - m_Id: 910307328
+    m_Key: system.not_enough_gold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 910307329
+    m_Key: system.bench_full
+    m_Metadata:
+      m_Items: []
+  - m_Id: 910307330
+    m_Key: system.max_level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 910307331
+    m_Key: system.unit_missing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 910307332
+    m_Key: system.invalid_position
+    m_Metadata:
+      m_Items: []
+  - m_Id: 910307333
+    m_Key: system.board_full
+    m_Metadata:
+      m_Items: []
+  - m_Id: 910307334
+    m_Key: system.no_deployed_units
+    m_Metadata:
+      m_Items: []
+  - m_Id: 910307335
+    m_Key: system.combat_not_ready
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679570767872
+    m_Key: system.combat_victory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739392
+    m_Key: system.combat_defeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739393
+    m_Key: system.combat_stalemate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739394
+    m_Key: system.game_over
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739395
+    m_Key: system.demo_clear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739396
+    m_Key: system.shop_departed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739397
+    m_Key: system.regroup_resolved
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739398
+    m_Key: system.invalid_node_action
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739399
+    m_Key: system.event_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739400
+    m_Key: system.event_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739401
+    m_Key: system.event_3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739402
+    m_Key: system.event_4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739403
+    m_Key: system.event_5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739404
+    m_Key: system.curse_unpurchasable
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739405
+    m_Key: system.reroll_sealed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3679591739406
+    m_Key: system.placement_petrified
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 6364127313294524441
+  references:
+    version: 2
+    RefIds:
+    - rid: 6364127313294524441
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1785761559698

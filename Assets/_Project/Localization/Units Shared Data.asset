@@ -1,0 +1,228 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Units Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Units
+  m_TableCollectionNameGuidString: 3219cd78daf44c44faba4c9d4f4784cb
+  m_Entries:
+  - m_Id: 843198464
+    m_Key: unit.char_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975680
+    m_Key: unit.char_002.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975681
+    m_Key: unit.char_003.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975682
+    m_Key: unit.char_004.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975683
+    m_Key: unit.char_005.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975684
+    m_Key: unit.char_006.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975685
+    m_Key: unit.char_007.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975686
+    m_Key: unit.char_008.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975687
+    m_Key: unit.char_009.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975688
+    m_Key: unit.char_010.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975689
+    m_Key: unit.char_011.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975690
+    m_Key: unit.char_012.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975691
+    m_Key: unit.char_013.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975692
+    m_Key: unit.char_014.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975693
+    m_Key: unit.char_015.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975694
+    m_Key: unit.char_016.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975695
+    m_Key: unit.char_017.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975696
+    m_Key: unit.char_018.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975697
+    m_Key: unit.char_019.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975698
+    m_Key: unit.char_020.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975699
+    m_Key: unit.char_021.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975700
+    m_Key: unit.char_022.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975701
+    m_Key: unit.char_023.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975702
+    m_Key: unit.char_024.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975703
+    m_Key: unit.char_025.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975704
+    m_Key: unit.char_026.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975705
+    m_Key: unit.char_027.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975706
+    m_Key: unit.char_028.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975707
+    m_Key: unit.char_029.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975708
+    m_Key: unit.char_030.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975709
+    m_Key: unit.char_031.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975710
+    m_Key: unit.char_032.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975711
+    m_Key: unit.char_033.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975712
+    m_Key: unit.char_034.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975713
+    m_Key: unit.char_035.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975714
+    m_Key: unit.char_036.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975715
+    m_Key: unit.char_037.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975716
+    m_Key: unit.char_038.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975717
+    m_Key: unit.char_039.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975718
+    m_Key: unit.char_040.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975719
+    m_Key: unit.char_041.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975720
+    m_Key: unit.char_042.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975721
+    m_Key: unit.char_043.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975722
+    m_Key: unit.char_044.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975723
+    m_Key: unit.char_045.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975724
+    m_Key: unit.char_046.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975725
+    m_Key: unit.char_047.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975726
+    m_Key: unit.char_048.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975727
+    m_Key: unit.char_049.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975728
+    m_Key: unit.char_050.name
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 6364127313294524442
+  references:
+    version: 2
+    RefIds:
+    - rid: 6364127313294524442
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1785761559917

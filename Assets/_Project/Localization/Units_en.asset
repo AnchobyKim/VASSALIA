@@ -1,0 +1,223 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Units_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 3219cd78daf44c44faba4c9d4f4784cb, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 843198464
+    m_Localized: Rekka, Ash-Horn Recruit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975680
+    m_Localized: Naru of the Old Fang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975681
+    m_Localized: Pipi Quickknife
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975682
+    m_Localized: Ttokka Sling-Eye
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975683
+    m_Localized: Mossback Sapling
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975684
+    m_Localized: Pudding Wall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975685
+    m_Localized: Veyra Emberhorn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975686
+    m_Localized: Lume, Pale Spark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975687
+    m_Localized: Iren, Grave Apprentice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975688
+    m_Localized: Sizzle Droplet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975689
+    m_Localized: Chiri Featherbell
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975690
+    m_Localized: Kaien Duskblade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975691
+    m_Localized: Gelda Splitblade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975692
+    m_Localized: Nix Blacktail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975693
+    m_Localized: Serin Moonstring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975694
+    m_Localized: Borun Honeyshield
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975695
+    m_Localized: Helga Brokenwing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975696
+    m_Localized: Rootgel Mireling
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975697
+    m_Localized: Sola Leaf-Flame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975698
+    m_Localized: Ooze Mortician
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975699
+    m_Localized: Captain Nokk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975700
+    m_Localized: Marrow Halberd
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975701
+    m_Localized: Velis Nightstep
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975702
+    m_Localized: Kael Crimson Bow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975703
+    m_Localized: Miriya Longwhisker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975704
+    m_Localized: Gharos Oathplate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975705
+    m_Localized: Torga Rush-Tusk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975706
+    m_Localized: Astral Core A-17
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975707
+    m_Localized: Dokki Bone-Sorter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975708
+    m_Localized: Lythra Veil-Captain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975709
+    m_Localized: Nemu Root-Chanter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975710
+    m_Localized: Rowen Black Banner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975711
+    m_Localized: Ragna Sunmane
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975712
+    m_Localized: Sable Afterimage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975713
+    m_Localized: Brakka Ironbow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975714
+    m_Localized: Dromak Gate-Horn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975715
+    m_Localized: Barkhuld Linebreaker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975716
+    m_Localized: Erel Ashwing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975717
+    m_Localized: Lacrimosa Gravegel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975718
+    m_Localized: Verdant Runehand
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975719
+    m_Localized: Malpha Blood-Censer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975720
+    m_Localized: Nyxara Thorn-Seer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975721
+    m_Localized: Saira Stripe-General
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975722
+    m_Localized: Valakus Red Sovereign
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975723
+    m_Localized: Seraphina Duskmantle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975724
+    m_Localized: Aegira Manyhide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975725
+    m_Localized: Vordrake, Hollow Wing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975726
+    m_Localized: Merlin, Crown of Cinders
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975727
+    m_Localized: Orpheon Star-Forged
+    m_Metadata:
+      m_Items: []
+  - m_Id: 859975728
+    m_Localized: Brynhild Eclipse Vow
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10a9a1040be0b0149ac494990d2941de, type: 3}
+  m_Name: Character_Demo
+  m_EditorClassIdentifier: Assembly-CSharp::Vassalia.Content.CharacterDefinition
+  id: character_demo
+  nameKey:
+    table: UI
+    entry: character.character_demo.name
+  startingGold: 5
+  startingRelicId: 
+  startingUnitIds:
+  - char_001
+  - char_003
+  - char_004
+  - char_005
+  - char_006
+  - char_008
+  - char_010
+  - char_011
+  - char_012
+  - char_013
+  - char_014
+  - char_016
+  - char_017
+  - char_018
+  - char_019
+  - char_020
+  - char_023
+  - char_025
+  - char_027
+  - char_031
+  - char_033
+  - char_034
+  - char_035
+  - char_036
+  - char_038
+  - char_040
+  - char_044
+  - char_045
+  - char_046
+  - char_050
+  extraUnitIds:
+  - char_002
+  - char_007
+  - char_009
+  - char_015
+  - char_021
+  - char_022
+  - char_024
+  - char_026
+  - char_028
+  - char_029
+  - char_030
+  - char_032
+  - char_037
+  - char_039
+  - char_041
+  - char_042
+  - char_043
+  - char_047
+  - char_048
+  - char_049

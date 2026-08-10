@@ -1,0 +1,1471 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 203c880955173ea46b78102fb036170a, type: 3}
+  m_Name: GameContentCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Vassalia.Content.GameContentCatalog
+  units:
+  - id: char_001
+    nameKey:
+      table: Units
+      entry: unit.char_001.name
+    cost: 1
+    lineages:
+    - Demon
+    jobs:
+    - Warrior
+    distance: 0
+    tempo: 1
+    abilityDamageType: 0
+    role: 1
+    baseStats:
+      maxHealth: 750
+      maxMana: 60
+      startingMana: 10
+      physicalAttack: 40
+      magicAttack: 25
+      physicalDefense: 30
+      magicDefense: 30
+      attackSpeed: 0.75
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_001
+    displayName: "\uC7BF\uBFD4 \uC2E0\uBCD1 \uB808\uCE74"
+    skillName: "\uC7BF\uBD88 \uBCA0\uAE30"
+  - id: char_002
+    nameKey:
+      table: Units
+      entry: unit.char_002.name
+    cost: 1
+    lineages:
+    - Beastkin
+    - Ancient
+    jobs:
+    - Warrior
+    distance: 0
+    tempo: 0
+    abilityDamageType: 0
+    role: 1
+    baseStats:
+      maxHealth: 750
+      maxMana: 70
+      startingMana: 0
+      physicalAttack: 50
+      magicAttack: 20
+      physicalDefense: 40
+      magicDefense: 40
+      attackSpeed: 0.6
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_002
+    displayName: "\uC624\uB798\uB41C \uC1A1\uACF3\uB2C8 \uB098\uB8E8"
+    skillName: "\uACE0\uB300 \uB9F9\uD0C0"
+  - id: char_003
+    nameKey:
+      table: Units
+      entry: unit.char_003.name
+    cost: 1
+    lineages:
+    - Gobl
+    jobs:
+    - Assassin
+    distance: 0
+    tempo: 1
+    abilityDamageType: 0
+    role: 2
+    baseStats:
+      maxHealth: 700
+      maxMana: 40
+      startingMana: 10
+      physicalAttack: 50
+      magicAttack: 20
+      physicalDefense: 30
+      magicDefense: 30
+      attackSpeed: 0.7
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_003
+    displayName: "\uBE60\uB978\uCE7C \uD53C\uD53C"
+    skillName: "\uD53C\uC758 \uB09C\uB3C4\uC9C8"
+  - id: char_004
+    nameKey:
+      table: Units
+      entry: unit.char_004.name
+    cost: 1
+    lineages:
+    - Gobl
+    jobs:
+    - Hunter
+    distance: 1
+    tempo: 1
+    abilityDamageType: 0
+    role: 5
+    baseStats:
+      maxHealth: 550
+      maxMana: 35
+      startingMana: 0
+      physicalAttack: 40
+      magicAttack: 20
+      physicalDefense: 15
+      magicDefense: 15
+      attackSpeed: 0.8
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 4
+      mobility: 1
+    skillId: skill_char_004
+    displayName: "\uB3CC\uB208 \uD1A0\uCE74"
+    skillName: "\uB3CC\uB208 \uC0AC\uB0E5"
+  - id: char_005
+    nameKey:
+      table: Units
+      entry: unit.char_005.name
+    cost: 1
+    lineages:
+    - Treant
+    jobs:
+    - Guardian
+    distance: 0
+    tempo: 0
+    abilityDamageType: 1
+    role: 3
+    baseStats:
+      maxHealth: 800
+      maxMana: 80
+      startingMana: 20
+      physicalAttack: 50
+      magicAttack: 45
+      physicalDefense: 45
+      magicDefense: 45
+      attackSpeed: 0.6
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_005
+    displayName: "\uC774\uB07C\uB4F1 \uC0C8\uC2F9\uBCD1"
+    skillName: "\uC0C8\uC2F9\uC758 \uC218\uD638"
+  - id: char_006
+    nameKey:
+      table: Units
+      entry: unit.char_006.name
+    cost: 1
+    lineages:
+    - Slime
+    jobs:
+    - Guardian
+    distance: 0
+    tempo: 0
+    abilityDamageType: 0
+    role: 3
+    baseStats:
+      maxHealth: 800
+      maxMana: 90
+      startingMana: 30
+      physicalAttack: 45
+      magicAttack: 30
+      physicalDefense: 45
+      magicDefense: 45
+      attackSpeed: 0.6
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_006
+    displayName: "\uB9D0\uB791\uBC29\uD328 \uD3EC\uC694"
+    skillName: "\uB9D0\uB791 \uBC18\uACA9"
+  - id: char_007
+    nameKey:
+      table: Units
+      entry: unit.char_007.name
+    cost: 1
+    lineages:
+    - Demon
+    jobs:
+    - Vanguard
+    - Battle Mage
+    distance: 0
+    tempo: 0
+    abilityDamageType: 1
+    role: 0
+    baseStats:
+      maxHealth: 750
+      maxMana: 65
+      startingMana: 20
+      physicalAttack: 60
+      magicAttack: 55
+      physicalDefense: 40
+      magicDefense: 40
+      attackSpeed: 0.65
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 2
+      mobility: 1
+    skillId: skill_char_007
+    displayName: "\uBD88\uC528\uBFD4 \uBCA0\uC774\uB77C"
+    skillName: "\uC794\uBD88 \uBC29\uBCBD"
+  - id: char_008
+    nameKey:
+      table: Units
+      entry: unit.char_008.name
+    cost: 1
+    lineages:
+    - Undead
+    jobs:
+    - Elementalist
+    distance: 1
+    tempo: 1
+    abilityDamageType: 1
+    role: 0
+    baseStats:
+      maxHealth: 500
+      maxMana: 45
+      startingMana: 0
+      physicalAttack: 30
+      magicAttack: 65
+      physicalDefense: 15
+      magicDefense: 15
+      attackSpeed: 0.7
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 4
+      mobility: 1
+    skillId: skill_char_008
+    displayName: "\uCC3D\uBC31\uD55C \uBD88\uAF43 \uB8E8\uBA54"
+    skillName: "\uCC3D\uBC31\uD55C \uC5F0\uC18C"
+  - id: char_009
+    nameKey:
+      table: Units
+      entry: unit.char_009.name
+    cost: 1
+    lineages:
+    - Fallen
+    jobs:
+    - Necromancer
+    distance: 1
+    tempo: 0
+    abilityDamageType: 1
+    role: 4
+    baseStats:
+      maxHealth: 500
+      maxMana: 60
+      startingMana: 20
+      physicalAttack: 30
+      magicAttack: 60
+      physicalDefense: 15
+      magicDefense: 15
+      attackSpeed: 0.7
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 4
+      mobility: 1
+    skillId: skill_char_009
+    displayName: "\uBB34\uB364 \uACAC\uC2B5\uC0DD \uC774\uB80C"
+    skillName: "\uC794\uC5EC \uC800\uC8FC"
+  - id: char_010
+    nameKey:
+      table: Units
+      entry: unit.char_010.name
+    cost: 1
+    lineages:
+    - Slime
+    jobs:
+    - Battle Mage
+    distance: 0
+    tempo: 1
+    abilityDamageType: 1
+    role: 0
+    baseStats:
+      maxHealth: 700
+      maxMana: 40
+      startingMana: 10
+      physicalAttack: 40
+      magicAttack: 55
+      physicalDefense: 30
+      magicDefense: 30
+      attackSpeed: 0.75
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 2
+      mobility: 1
+    skillId: skill_char_010
+    displayName: "\uB9C8\uB825\uBC29\uC6B8 \uBBF8\uB8E8"
+    skillName: "\uB9C8\uB825 \uBC29\uC6B8"
+  - id: char_011
+    nameKey:
+      table: Units
+      entry: unit.char_011.name
+    cost: 1
+    lineages:
+    - Beastkin
+    jobs:
+    - Shaman
+    distance: 1
+    tempo: 1
+    abilityDamageType: 1
+    role: 4
+    baseStats:
+      maxHealth: 550
+      maxMana: 55
+      startingMana: 0
+      physicalAttack: 35
+      magicAttack: 50
+      physicalDefense: 20
+      magicDefense: 20
+      attackSpeed: 0.7
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 4
+      mobility: 1
+    skillId: skill_char_011
+    displayName: "\uAE43\uBC29\uC6B8 \uCE58\uB9AC"
+    skillName: "\uAE43\uBC14\uB78C \uCD95\uBCF5"
+  - id: char_012
+    nameKey:
+      table: Units
+      entry: unit.char_012.name
+    cost: 2
+    lineages:
+    - Dark Elf
+    jobs:
+    - Warrior
+    distance: 0
+    tempo: 1
+    abilityDamageType: 0
+    role: 1
+    baseStats:
+      maxHealth: 800
+      maxMana: 70
+      startingMana: 10
+      physicalAttack: 50
+      magicAttack: 25
+      physicalDefense: 45
+      magicDefense: 45
+      attackSpeed: 0.8
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_012
+    displayName: "\uD669\uD63C\uAC80 \uCE74\uC774\uC5D4"
+    skillName: "\uD669\uD63C \uAD00\uD1B5"
+  - id: char_013
+    nameKey:
+      table: Units
+      entry: unit.char_013.name
+    cost: 2
+    lineages:
+    - Slime
+    jobs:
+    - Warrior
+    distance: 0
+    tempo: 0
+    abilityDamageType: 0
+    role: 1
+    baseStats:
+      maxHealth: 850
+      maxMana: 65
+      startingMana: 20
+      physicalAttack: 45
+      magicAttack: 30
+      physicalDefense: 50
+      magicDefense: 50
+      attackSpeed: 0.65
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_013
+    displayName: "\uC824\uAC80 \uAC94\uB2E4"
+    skillName: "\uC824\uB9AC \uCCA0\uBCBD"
+  - id: char_014
+    nameKey:
+      table: Units
+      entry: unit.char_014.name
+    cost: 2
+    lineages:
+    - Demon
+    jobs:
+    - Assassin
+    distance: 0
+    tempo: 1
+    abilityDamageType: 0
+    role: 2
+    baseStats:
+      maxHealth: 800
+      maxMana: 35
+      startingMana: 0
+      physicalAttack: 55
+      magicAttack: 25
+      physicalDefense: 45
+      magicDefense: 45
+      attackSpeed: 0.7
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_014
+    displayName: "\uAC80\uC740\uAF2C\uB9AC \uB2C9\uC2A4"
+    skillName: "\uAC80\uC740\uAF2C\uB9AC \uC2B5\uACA9"
+  - id: char_015
+    nameKey:
+      table: Units
+      entry: unit.char_015.name
+    cost: 2
+    lineages:
+    - Dark Elf
+    jobs:
+    - Hunter
+    - Elementalist
+    distance: 1
+    tempo: 0
+    abilityDamageType: 1
+    role: 0
+    baseStats:
+      maxHealth: 650
+      maxMana: 100
+      startingMana: 50
+      physicalAttack: 30
+      magicAttack: 75
+      physicalDefense: 20
+      magicDefense: 20
+      attackSpeed: 0.75
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 5
+      mobility: 1
+    skillId: skill_char_015
+    displayName: "\uB2EC\uC2DC\uC704 \uC138\uB9B0"
+    skillName: "\uB2EC\uBE5B \uAD00\uD1B5\uD654\uC0B4"
+  - id: char_016
+    nameKey:
+      table: Units
+      entry: unit.char_016.name
+    cost: 2
+    lineages:
+    - Beastkin
+    jobs:
+    - Guardian
+    distance: 0
+    tempo: 0
+    abilityDamageType: 0
+    role: 3
+    baseStats:
+      maxHealth: 1050
+      maxMana: 60
+      startingMana: 0
+      physicalAttack: 35
+      magicAttack: 30
+      physicalDefense: 50
+      magicDefense: 50
+      attackSpeed: 0.6
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_016
+    displayName: "\uAFC0\uBC29\uD328 \uBCF4\uB8EC"
+    skillName: "\uAFC0\uBC29\uD328 \uBC00\uCE58\uAE30"
+  - id: char_017
+    nameKey:
+      table: Units
+      entry: unit.char_017.name
+    cost: 2
+    lineages:
+    - Fallen
+    jobs:
+    - Vanguard
+    distance: 0
+    tempo: 0
+    abilityDamageType: 0
+    role: 1
+    baseStats:
+      maxHealth: 1000
+      maxMana: 75
+      startingMana: 20
+      physicalAttack: 40
+      magicAttack: 30
+      physicalDefense: 45
+      magicDefense: 45
+      attackSpeed: 0.65
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_017
+    displayName: "\uBD80\uB7EC\uC9C4 \uB0A0\uAC1C \uD5EC\uAC00"
+    skillName: "\uCD94\uB77D \uB3CC\uC9C4"
+  - id: char_018
+    nameKey:
+      table: Units
+      entry: unit.char_018.name
+    cost: 2
+    lineages:
+    - Slime
+    - Treant
+    jobs:
+    - Vanguard
+    distance: 0
+    tempo: 1
+    abilityDamageType: 1
+    role: 3
+    baseStats:
+      maxHealth: 1000
+      maxMana: 55
+      startingMana: 20
+      physicalAttack: 40
+      magicAttack: 55
+      physicalDefense: 55
+      magicDefense: 55
+      attackSpeed: 0.7
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_018
+    displayName: "\uBFCC\uB9AC\uC824 \uB2AA\uAF2C\uB9C8"
+    skillName: "\uB2AA\uBFCC\uB9AC \uBC15\uB3D9"
+  - id: char_019
+    nameKey:
+      table: Units
+      entry: unit.char_019.name
+    cost: 2
+    lineages:
+    - Treant
+    jobs:
+    - Elementalist
+    distance: 1
+    tempo: 0
+    abilityDamageType: 1
+    role: 0
+    baseStats:
+      maxHealth: 650
+      maxMana: 85
+      startingMana: 20
+      physicalAttack: 30
+      magicAttack: 75
+      physicalDefense: 25
+      magicDefense: 25
+      attackSpeed: 0.7
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 4
+      mobility: 1
+    skillId: skill_char_019
+    displayName: "\uC78E\uBD88 \uC194\uB77C"
+    skillName: "\uC78E\uBD88 \uC528\uC557"
+  - id: char_020
+    nameKey:
+      table: Units
+      entry: unit.char_020.name
+    cost: 2
+    lineages:
+    - Slime
+    jobs:
+    - Necromancer
+    distance: 1
+    tempo: 1
+    abilityDamageType: 1
+    role: 4
+    baseStats:
+      maxHealth: 650
+      maxMana: 50
+      startingMana: 10
+      physicalAttack: 30
+      magicAttack: 70
+      physicalDefense: 20
+      magicDefense: 20
+      attackSpeed: 0.75
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 4
+      mobility: 1
+    skillId: skill_char_020
+    displayName: "\uD63C\uB839\uC824 \uBAA8\uB974\uBE44"
+    skillName: "\uD63C\uB839 \uC810\uC561"
+  - id: char_021
+    nameKey:
+      table: Units
+      entry: unit.char_021.name
+    cost: 2
+    lineages:
+    - Gobl
+    - Undead
+    jobs:
+    - Commander
+    distance: 1
+    tempo: 1
+    abilityDamageType: 1
+    role: 4
+    baseStats:
+      maxHealth: 700
+      maxMana: 60
+      startingMana: 20
+      physicalAttack: 35
+      magicAttack: 65
+      physicalDefense: 20
+      magicDefense: 20
+      attackSpeed: 0.7
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 4
+      mobility: 1
+    skillId: skill_char_021
+    displayName: "\uD718\uD30C\uB78C \uB300\uC7A5 \uB178\uD06C"
+    skillName: "\uC8FD\uC740 \uC790\uC758 \uD589\uC9C4\uACE1"
+  - id: char_022
+    nameKey:
+      table: Units
+      entry: unit.char_022.name
+    cost: 3
+    lineages:
+    - Undead
+    jobs:
+    - Warrior
+    distance: 0
+    tempo: 0
+    abilityDamageType: 0
+    role: 1
+    baseStats:
+      maxHealth: 1050
+      maxMana: 85
+      startingMana: 20
+      physicalAttack: 60
+      magicAttack: 30
+      physicalDefense: 50
+      magicDefense: 50
+      attackSpeed: 0.75
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_022
+    displayName: "\uBC31\uACE8\uCC3D \uBAA8\uB974\uCE78"
+    skillName: "\uBC31\uACE8 \uD30C\uC1C4"
+  - id: char_023
+    nameKey:
+      table: Units
+      entry: unit.char_023.name
+    cost: 3
+    lineages:
+    - Dark Elf
+    jobs:
+    - Assassin
+    distance: 0
+    tempo: 1
+    abilityDamageType: 0
+    role: 2
+    baseStats:
+      maxHealth: 950
+      maxMana: 45
+      startingMana: 10
+      physicalAttack: 45
+      magicAttack: 30
+      physicalDefense: 40
+      magicDefense: 40
+      attackSpeed: 0.8
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_023
+    displayName: "\uBC24\uAC78\uC74C \uBCA8\uB9AC\uC2A4"
+    skillName: "\uBC24\uC758 \uC794\uC0C1"
+  - id: char_024
+    nameKey:
+      table: Units
+      entry: unit.char_024.name
+    cost: 3
+    lineages:
+    - Demon
+    jobs:
+    - Hunter
+    distance: 1
+    tempo: 0
+    abilityDamageType: 0
+    role: 5
+    baseStats:
+      maxHealth: 750
+      maxMana: 90
+      startingMana: 30
+      physicalAttack: 70
+      magicAttack: 30
+      physicalDefense: 25
+      magicDefense: 25
+      attackSpeed: 0.7
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 5
+      mobility: 1
+    skillId: skill_char_024
+    displayName: "\uBD89\uC740\uD65C \uCE74\uC5D8"
+    skillName: "\uBD89\uC740 \uD3ED\uBC1C\uD654\uC0B4"
+  - id: char_025
+    nameKey:
+      table: Units
+      entry: unit.char_025.name
+    cost: 3
+    lineages:
+    - Beastkin
+    jobs:
+    - Hunter
+    distance: 1
+    tempo: 1
+    abilityDamageType: 0
+    role: 5
+    baseStats:
+      maxHealth: 800
+      maxMana: 60
+      startingMana: 30
+      physicalAttack: 30
+      magicAttack: 25
+      physicalDefense: 25
+      magicDefense: 25
+      attackSpeed: 0.8
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 4
+      mobility: 1
+    skillId: skill_char_025
+    displayName: "\uAE34\uC218\uC5FC \uBBF8\uB9AC\uC57C"
+    skillName: "\uC218\uC5FC\uBE44 \uD654\uC0B4"
+  - id: char_026
+    nameKey:
+      table: Units
+      entry: unit.char_026.name
+    cost: 3
+    lineages:
+    - Undead
+    jobs:
+    - Guardian
+    distance: 0
+    tempo: 0
+    abilityDamageType: 0
+    role: 3
+    baseStats:
+      maxHealth: 1200
+      maxMana: 100
+      startingMana: 30
+      physicalAttack: 60
+      magicAttack: 35
+      physicalDefense: 45
+      magicDefense: 45
+      attackSpeed: 0.6
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_026
+    displayName: "\uB9F9\uC138\uAC11 \uAC00\uB85C\uC2A4"
+    skillName: "\uB9F9\uC138\uC758 \uACE8\uAC11"
+  - id: char_027
+    nameKey:
+      table: Units
+      entry: unit.char_027.name
+    cost: 3
+    lineages:
+    - Beastkin
+    jobs:
+    - Vanguard
+    distance: 0
+    tempo: 0
+    abilityDamageType: 0
+    role: 3
+    baseStats:
+      maxHealth: 1200
+      maxMana: 80
+      startingMana: 20
+      physicalAttack: 50
+      magicAttack: 35
+      physicalDefense: 50
+      magicDefense: 50
+      attackSpeed: 0.65
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_027
+    displayName: "\uB3CC\uC5C4\uB2C8 \uD1A0\uB974\uAC00"
+    skillName: "\uB3CC\uC5C4\uB2C8 \uB3CC\uC9C4"
+  - id: char_028
+    nameKey:
+      table: Units
+      entry: unit.char_028.name
+    cost: 3
+    lineages:
+    - Ancient
+    jobs:
+    - Elementalist
+    distance: 1
+    tempo: 1
+    abilityDamageType: 1
+    role: 0
+    baseStats:
+      maxHealth: 750
+      maxMana: 55
+      startingMana: 20
+      physicalAttack: 40
+      magicAttack: 90
+      physicalDefense: 20
+      magicDefense: 20
+      attackSpeed: 0.75
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 5
+      mobility: 1
+    skillId: skill_char_028
+    displayName: "\uC131\uCC44 \uBA54\uC774\uB4DC A-17"
+    skillName: "A-17 \uB9C8\uB825 \uC5F0\uC0AC"
+  - id: char_029
+    nameKey:
+      table: Units
+      entry: unit.char_029.name
+    cost: 3
+    lineages:
+    - Gobl
+    jobs:
+    - Necromancer
+    distance: 1
+    tempo: 1
+    abilityDamageType: 1
+    role: 4
+    baseStats:
+      maxHealth: 750
+      maxMana: 50
+      startingMana: 10
+      physicalAttack: 35
+      magicAttack: 85
+      physicalDefense: 20
+      magicDefense: 20
+      attackSpeed: 0.7
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 4
+      mobility: 1
+    skillId: skill_char_029
+    displayName: "\uB3CC\uACA9\uC7A5 \uB3C4\uD0A4"
+    skillName: "\uB3CC\uACA9 \uC800\uC8FC"
+  - id: char_030
+    nameKey:
+      table: Units
+      entry: unit.char_030.name
+    cost: 3
+    lineages:
+    - Dark Elf
+    jobs:
+    - Battle Mage
+    - Commander
+    distance: 0
+    tempo: 0
+    abilityDamageType: 1
+    role: 0
+    baseStats:
+      maxHealth: 1050
+      maxMana: 110
+      startingMana: 40
+      physicalAttack: 50
+      magicAttack: 85
+      physicalDefense: 45
+      magicDefense: 45
+      attackSpeed: 0.6
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 2
+      mobility: 1
+    skillId: skill_char_030
+    displayName: "\uC7A5\uB9C9\uB300\uC7A5 \uB9AC\uD2B8\uB77C"
+    skillName: "\uC7A5\uB9C9 \uC9C0\uD718"
+  - id: char_031
+    nameKey:
+      table: Units
+      entry: unit.char_031.name
+    cost: 3
+    lineages:
+    - Treant
+    jobs:
+    - Shaman
+    distance: 1
+    tempo: 1
+    abilityDamageType: 1
+    role: 4
+    baseStats:
+      maxHealth: 800
+      maxMana: 70
+      startingMana: 30
+      physicalAttack: 45
+      magicAttack: 80
+      physicalDefense: 25
+      magicDefense: 25
+      attackSpeed: 0.7
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 4
+      mobility: 1
+    skillId: skill_char_031
+    displayName: "\uBFCC\uB9AC\uB178\uB798 \uB124\uBB34"
+    skillName: "\uBFCC\uB9AC\uC758 \uCE58\uC720\uAC00"
+  - id: char_032
+    nameKey:
+      table: Units
+      entry: unit.char_032.name
+    cost: 3
+    lineages:
+    - Fallen
+    jobs:
+    - Commander
+    distance: 1
+    tempo: 1
+    abilityDamageType: 0
+    role: 4
+    baseStats:
+      maxHealth: 800
+      maxMana: 60
+      startingMana: 20
+      physicalAttack: 40
+      magicAttack: 50
+      physicalDefense: 25
+      magicDefense: 25
+      attackSpeed: 0.75
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 4
+      mobility: 1
+    skillId: skill_char_032
+    displayName: "\uAC80\uC740\uAE43\uBC1C \uB85C\uC6EC"
+    skillName: "\uAC80\uC740 \uAE43\uBC1C"
+  - id: char_033
+    nameKey:
+      table: Units
+      entry: unit.char_033.name
+    cost: 4
+    lineages:
+    - Beastkin
+    jobs:
+    - Warrior
+    distance: 0
+    tempo: 0
+    abilityDamageType: 0
+    role: 1
+    baseStats:
+      maxHealth: 1200
+      maxMana: 100
+      startingMana: 30
+      physicalAttack: 60
+      magicAttack: 35
+      physicalDefense: 65
+      magicDefense: 65
+      attackSpeed: 0.6
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_033
+    displayName: "\uD0DC\uC591\uAC08\uAE30 \uB77C\uADF8\uB098"
+    skillName: "\uD0DC\uC591\uAC08\uAE30 \uC77C\uACA9"
+  - id: char_034
+    nameKey:
+      table: Units
+      entry: unit.char_034.name
+    cost: 4
+    lineages:
+    - Undead
+    jobs:
+    - Assassin
+    distance: 0
+    tempo: 1
+    abilityDamageType: 1
+    role: 2
+    baseStats:
+      maxHealth: 1100
+      maxMana: 60
+      startingMana: 20
+      physicalAttack: 65
+      magicAttack: 100
+      physicalDefense: 55
+      magicDefense: 55
+      attackSpeed: 0.85
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_034
+    displayName: "\uC794\uC0C1 \uC138\uC774\uBE14"
+    skillName: "\uB9DD\uB839 \uC794\uC0C1"
+  - id: char_035
+    nameKey:
+      table: Units
+      entry: unit.char_035.name
+    cost: 4
+    lineages:
+    - Gobl
+    jobs:
+    - Hunter
+    distance: 1
+    tempo: 0
+    abilityDamageType: 0
+    role: 5
+    baseStats:
+      maxHealth: 950
+      maxMana: 110
+      startingMana: 40
+      physicalAttack: 50
+      magicAttack: 30
+      physicalDefense: 30
+      magicDefense: 30
+      attackSpeed: 0.7
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 6
+      mobility: 1
+    skillId: skill_char_035
+    displayName: "\uCCA0\uAD81 \uBE0C\uB77C\uCE74"
+    skillName: "\uCCA0\uAD81 \uAD00\uD1B5\uD3EC"
+  - id: char_036
+    nameKey:
+      table: Units
+      entry: unit.char_036.name
+    cost: 4
+    lineages:
+    - Demon
+    jobs:
+    - Guardian
+    distance: 0
+    tempo: 0
+    abilityDamageType: 0
+    role: 3
+    baseStats:
+      maxHealth: 1400
+      maxMana: 120
+      startingMana: 40
+      physicalAttack: 70
+      magicAttack: 45
+      physicalDefense: 60
+      magicDefense: 60
+      attackSpeed: 0.65
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_036
+    displayName: "\uBB38\uBFD4 \uB4DC\uB85C\uB9C8\uD06C"
+    skillName: "\uBB38\uBFD4 \uC694\uC0C8"
+  - id: char_037
+    nameKey:
+      table: Units
+      entry: unit.char_037.name
+    cost: 4
+    lineages:
+    - Treant
+    jobs:
+    - Vanguard
+    distance: 0
+    tempo: 0
+    abilityDamageType: 0
+    role: 3
+    baseStats:
+      maxHealth: 1400
+      maxMana: 100
+      startingMana: 30
+      physicalAttack: 60
+      magicAttack: 45
+      physicalDefense: 70
+      magicDefense: 70
+      attackSpeed: 0.6
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_037
+    displayName: "\uBC29\uCC45\uD30C\uAD34 \uBC14\uB974\uCFE8\uB4DC"
+    skillName: "\uBC29\uCC45\uD30C\uAD34"
+  - id: char_038
+    nameKey:
+      table: Units
+      entry: unit.char_038.name
+    cost: 4
+    lineages:
+    - Fallen
+    jobs:
+    - Elementalist
+    distance: 1
+    tempo: 0
+    abilityDamageType: 1
+    role: 0
+    baseStats:
+      maxHealth: 950
+      maxMana: 120
+      startingMana: 50
+      physicalAttack: 55
+      magicAttack: 115
+      physicalDefense: 30
+      magicDefense: 30
+      attackSpeed: 0.7
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 5
+      mobility: 1
+    skillId: skill_char_038
+    displayName: "\uC608\uC5B8\uC758 \uB0A0\uAC1C \uC5D0\uB810"
+    skillName: "\uAC80\uC740 \uC608\uC5B8"
+  - id: char_039
+    nameKey:
+      table: Units
+      entry: unit.char_039.name
+    cost: 4
+    lineages:
+    - Slime
+    jobs:
+    - Necromancer
+    distance: 1
+    tempo: 0
+    abilityDamageType: 1
+    role: 4
+    baseStats:
+      maxHealth: 950
+      maxMana: 100
+      startingMana: 40
+      physicalAttack: 60
+      magicAttack: 105
+      physicalDefense: 30
+      magicDefense: 30
+      attackSpeed: 0.65
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 5
+      mobility: 1
+    skillId: skill_char_039
+    displayName: "\uBB18\uC9C0\uC824 \uB77C\uD06C\uB9AC\uBAA8\uC0AC"
+    skillName: "\uB77C\uD06C\uB9AC\uBAA8\uC0AC\uC758 \uBB18\uC9C0"
+  - id: char_040
+    nameKey:
+      table: Units
+      entry: unit.char_040.name
+    cost: 4
+    lineages:
+    - Treant
+    jobs:
+    - Battle Mage
+    distance: 0
+    tempo: 0
+    abilityDamageType: 1
+    role: 0
+    baseStats:
+      maxHealth: 1200
+      maxMana: 90
+      startingMana: 30
+      physicalAttack: 65
+      magicAttack: 105
+      physicalDefense: 45
+      magicDefense: 45
+      attackSpeed: 0.6
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 2
+      mobility: 1
+    skillId: skill_char_040
+    displayName: "\uB8EC\uC190 \uBCA0\uB974\uB2E8\uD2B8"
+    skillName: "\uB300\uC9C0 \uB8EC\uAC15\uD0C0"
+  - id: char_041
+    nameKey:
+      table: Units
+      entry: unit.char_041.name
+    cost: 4
+    lineages:
+    - Demon
+    jobs:
+    - Shaman
+    distance: 1
+    tempo: 0
+    abilityDamageType: 1
+    role: 4
+    baseStats:
+      maxHealth: 950
+      maxMana: 100
+      startingMana: 30
+      physicalAttack: 50
+      magicAttack: 100
+      physicalDefense: 35
+      magicDefense: 35
+      attackSpeed: 0.7
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 4
+      mobility: 1
+    skillId: skill_char_041
+    displayName: "\uD53C\uD5A5\uB85C \uB9D0\uD30C"
+    skillName: "\uD53C\uC758 \uD5A5\uB85C"
+  - id: char_042
+    nameKey:
+      table: Units
+      entry: unit.char_042.name
+    cost: 4
+    lineages:
+    - Dark Elf
+    jobs:
+    - Shaman
+    distance: 1
+    tempo: 1
+    abilityDamageType: 1
+    role: 4
+    baseStats:
+      maxHealth: 950
+      maxMana: 65
+      startingMana: 20
+      physicalAttack: 55
+      magicAttack: 110
+      physicalDefense: 25
+      magicDefense: 25
+      attackSpeed: 0.85
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 5
+      mobility: 1
+    skillId: skill_char_042
+    displayName: "\uAC00\uC2DC\uC608\uC5B8 \uB2C9\uC0AC\uB77C"
+    skillName: "\uAC00\uC2DC \uC608\uC5B8"
+  - id: char_043
+    nameKey:
+      table: Units
+      entry: unit.char_043.name
+    cost: 4
+    lineages:
+    - Beastkin
+    jobs:
+    - Commander
+    distance: 1
+    tempo: 1
+    abilityDamageType: 0
+    role: 4
+    baseStats:
+      maxHealth: 1200
+      maxMana: 70
+      startingMana: 30
+      physicalAttack: 50
+      magicAttack: 60
+      physicalDefense: 40
+      magicDefense: 40
+      attackSpeed: 0.7
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 4
+      mobility: 1
+    skillId: skill_char_043
+    displayName: "\uC904\uBB34\uB2AC \uC7A5\uAD70 \uC0AC\uC774\uB77C"
+    skillName: "\uC0AC\uB0E5 \uC9C0\uD718"
+  - id: char_044
+    nameKey:
+      table: Units
+      entry: unit.char_044.name
+    cost: 5
+    lineages:
+    - Demon
+    jobs:
+    - Warrior
+    distance: 0
+    tempo: 0
+    abilityDamageType: 0
+    role: 1
+    baseStats:
+      maxHealth: 1300
+      maxMana: 120
+      startingMana: 50
+      physicalAttack: 60
+      magicAttack: 45
+      physicalDefense: 65
+      magicDefense: 65
+      attackSpeed: 0.8
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_044
+    displayName: "\uBD89\uC740\uAD70\uC8FC \uBC1C\uB77C\uCFE0\uC2A4"
+    skillName: "\uBD89\uC740\uAD70\uC8FC\uC758 \uCC98\uD615"
+  - id: char_045
+    nameKey:
+      table: Units
+      entry: unit.char_045.name
+    cost: 5
+    lineages:
+    - Dark Elf
+    jobs:
+    - Hunter
+    distance: 1
+    tempo: 0
+    abilityDamageType: 0
+    role: 5
+    baseStats:
+      maxHealth: 1000
+      maxMana: 140
+      startingMana: 70
+      physicalAttack: 20
+      magicAttack: 50
+      physicalDefense: 40
+      magicDefense: 40
+      attackSpeed: 0.9
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 6
+      mobility: 1
+    skillId: skill_char_045
+    displayName: "\uD669\uD63C\uB9DD\uD1A0 \uC138\uB77C\uD53C\uB098"
+    skillName: "\uD669\uD63C\uC120 \uC800\uACA9"
+  - id: char_046
+    nameKey:
+      table: Units
+      entry: unit.char_046.name
+    cost: 5
+    lineages:
+    - Beastkin
+    jobs:
+    - Guardian
+    distance: 0
+    tempo: 0
+    abilityDamageType: 0
+    role: 3
+    baseStats:
+      maxHealth: 1400
+      maxMana: 140
+      startingMana: 60
+      physicalAttack: 60
+      magicAttack: 55
+      physicalDefense: 70
+      magicDefense: 70
+      attackSpeed: 0.7
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_046
+    displayName: "\uB9CC\uD53C\uAC11 \uC544\uC774\uAE30\uB77C"
+    skillName: "\uB9CC\uD53C\uAC11 \uC218\uD638\uC9C4"
+  - id: char_047
+    nameKey:
+      table: Units
+      entry: unit.char_047.name
+    cost: 5
+    lineages:
+    - Undead
+    jobs:
+    - Vanguard
+    distance: 0
+    tempo: 0
+    abilityDamageType: 1
+    role: 3
+    baseStats:
+      maxHealth: 1400
+      maxMana: 120
+      startingMana: 50
+      physicalAttack: 60
+      magicAttack: 125
+      physicalDefense: 70
+      magicDefense: 70
+      attackSpeed: 0.6
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 1
+      mobility: 1
+    skillId: skill_char_047
+    displayName: "\uBE48\uB0A0\uAC1C \uBCF4\uB4DC\uB808\uC774\uD06C"
+    skillName: "\uACF5\uD5C8\uB099\uD558"
+  - id: char_048
+    nameKey:
+      table: Units
+      entry: unit.char_048.name
+    cost: 5
+    lineages:
+    - Demon Lord
+    jobs:
+    - Elementalist
+    distance: 1
+    tempo: 0
+    abilityDamageType: 1
+    role: 0
+    baseStats:
+      maxHealth: 1100
+      maxMana: 140
+      startingMana: 60
+      physicalAttack: 40
+      magicAttack: 150
+      physicalDefense: 45
+      magicDefense: 45
+      attackSpeed: 0.9
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 5
+      mobility: 1
+    skillId: skill_char_048
+    displayName: "\uBC18\uC778\uBC18\uB9C8 \uBA40\uB9B0"
+    skillName: "\uAC80\uC740 \uD0DC\uC591"
+  - id: char_049
+    nameKey:
+      table: Units
+      entry: unit.char_049.name
+    cost: 5
+    lineages:
+    - Ancient
+    jobs:
+    - Battle Mage
+    distance: 0
+    tempo: 0
+    abilityDamageType: 1
+    role: 0
+    baseStats:
+      maxHealth: 1300
+      maxMana: 110
+      startingMana: 40
+      physicalAttack: 30
+      magicAttack: 135
+      physicalDefense: 55
+      magicDefense: 55
+      attackSpeed: 0.8
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 2
+      mobility: 1
+    skillId: skill_char_049
+    displayName: "\uACE0\uB8E1 \uC870\uC5B8\uAC00 \uC624\uB974\uD398\uC628"
+    skillName: "\uACE0\uB8E1\uC758 \uC228\uACB0"
+  - id: char_050
+    nameKey:
+      table: Units
+      entry: unit.char_050.name
+    cost: 5
+    lineages:
+    - Fallen
+    jobs:
+    - Shaman
+    distance: 1
+    tempo: 0
+    abilityDamageType: 1
+    role: 4
+    baseStats:
+      maxHealth: 1100
+      maxMana: 150
+      startingMana: 70
+      physicalAttack: 35
+      magicAttack: 130
+      physicalDefense: 40
+      magicDefense: 40
+      attackSpeed: 0.75
+      criticalChance: 0.2
+      lifeSteal: 0
+      attackRange: 5
+      mobility: 1
+    skillId: skill_char_050
+    displayName: "\uC2DD\uC6D4\uB9F9\uC138 \uBE0C\uB940\uD790\uB4DC"
+    skillName: "\uC2DD\uC6D4\uC758 \uB9F9\uC138"

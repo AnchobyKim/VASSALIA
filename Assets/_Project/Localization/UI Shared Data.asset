@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: UI Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: UI
+  m_TableCollectionNameGuidString: 7f749c57fda80a647a0809bf23b82ce2
+  m_Entries:
+  - m_Id: 3288477696
+    m_Key: ui.unit.none_selected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3330420736
+    m_Key: ui.unit.selected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3334615040
+    m_Key: ui.status
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3334615041
+    m_Key: ui.action.reroll
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3334615042
+    m_Key: ui.action.level_up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3334615043
+    m_Key: ui.action.unlock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3334615044
+    m_Key: ui.action.lock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3334615045
+    m_Key: ui.action.start_battle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3334615046
+    m_Key: ui.shop.sold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3334615047
+    m_Key: ui.shop.offer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3334615048
+    m_Key: character.character_demo.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682863296512
+    m_Key: ui.action.continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239552
+    m_Key: ui.action.sell
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239553
+    m_Key: ui.shop.curse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239554
+    m_Key: ui.node.combat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239555
+    m_Key: ui.node.elite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239556
+    m_Key: ui.node.boss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239557
+    m_Key: ui.node.shop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239558
+    m_Key: ui.node.regroup
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239559
+    m_Key: ui.node.event
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239560
+    m_Key: ui.result.demo_clear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3682905239561
+    m_Key: ui.result.game_over
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 6364127313294524440
+  references:
+    version: 2
+    RefIds:
+    - rid: 6364127313294524440
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1785761558901

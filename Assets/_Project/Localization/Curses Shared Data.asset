@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Curses Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Curses
+  m_TableCollectionNameGuidString: 7f3d0a60631224f42a2d98f47e200935
+  m_Entries:
+  - m_Id: 2495754240
+    m_Key: curse.phantom.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2520920064
+    m_Key: curse.selfharm.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2520920065
+    m_Key: curse.weighted.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2520920066
+    m_Key: curse.seal.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2520920067
+    m_Key: curse.proliferation.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2520920068
+    m_Key: curse.petrification.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2520920069
+    m_Key: curse.saturation.name
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 6364127313525735424
+  references:
+    version: 2
+    RefIds:
+    - rid: 6364127313525735424
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1785762436987

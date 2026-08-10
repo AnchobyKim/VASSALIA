@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 904c4bebeff4360418db457414eeaf1c, type: 3}
+  m_Name: Chapter2_Stage1_EliteEncounter02
+  m_EditorClassIdentifier: Assembly-CSharp::Vassalia.Combat.EnemyEncounterSO
+  encounterId: Chapter2_Stage1_EliteEncounter02
+  contentCatalog: {fileID: 11400000, guid: 1748fe7de0ed00e4d8483351c1405c44, type: 2}
+  enemies:
+  - coordinate: 27
+    unitId: char_036
+    star: 2
+    equipmentIds:
+    - plate_vest
+  - coordinate: 29
+    unitId: char_037
+    star: 2
+    equipmentIds:
+    - warded_cloak
+  - coordinate: 31
+    unitId: char_038
+    star: 2
+    equipmentIds:
+    - crystal_staff
+  - coordinate: 25
+    unitId: char_039
+    star: 2
+    equipmentIds:
+    - vitality_belt

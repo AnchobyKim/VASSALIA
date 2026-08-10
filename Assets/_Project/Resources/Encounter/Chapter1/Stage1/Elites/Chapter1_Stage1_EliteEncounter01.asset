@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 904c4bebeff4360418db457414eeaf1c, type: 3}
+  m_Name: Chapter1_Stage1_EliteEncounter01
+  m_EditorClassIdentifier: Assembly-CSharp::Vassalia.Combat.EnemyEncounterSO
+  encounterId: Chapter1_Stage1_EliteEncounter01
+  contentCatalog: {fileID: 11400000, guid: 1748fe7de0ed00e4d8483351c1405c44, type: 2}
+  enemies:
+  - coordinate: 26
+    unitId: char_022
+    star: 1
+    equipmentIds:
+    - apprentice_orb
+    - 
+    - 
+  - coordinate: 28
+    unitId: char_023
+    star: 1
+    equipmentIds:
+    - plate_vest
+    - 
+    - 

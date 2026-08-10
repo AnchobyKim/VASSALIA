@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2abc05ee1917c0428abba5cb0825f8a, type: 3}
+  m_Name: Chapter1_Stage4_Pool
+  m_EditorClassIdentifier: Assembly-CSharp::Vassalia.Combat.EnemyEncounterPoolSO
+  chapter: 1
+  encounterKind: 0
+  stage: 4
+  encounters:
+  - {fileID: 11400000, guid: 6c675a704ac34c34c916eaae7cc5cede, type: 2}
+  - {fileID: 11400000, guid: 2ecbb351cfc96534cad9463e984737f0, type: 2}
